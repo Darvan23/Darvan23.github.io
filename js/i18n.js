@@ -116,6 +116,12 @@
         "Projecten uit mijn opleiding Software Development (alleen of in een Scrum-team) en eigen werk.":
             "Projects from my Software Development course (solo or in a Scrum team) and my own work.",
         "Eigen project, website": "Own project, website",
+        "Eigen bedrijf, website": "Own business, website",
+        "Mijn webdesign-bedrijf samen met Hasan Haj Taha. Wij maken websites voor kleine bedrijven en digitale trouwuitnodigingen. Ik bouwde de website, het logo en de demo-uitnodiging met vier ontwerpen.": "My web design business together with Hasan Haj Taha. We make websites for small businesses and digital wedding invitations. I built the website, the logo and the demo invitation with four designs.",
+        "Samen met Hasan Haj Taha werk ik ook als": "Together with Hasan Haj Taha I also work as",
+        ", ons webdesign-bedrijf.": ", our web design business.",
+        "Open de Klikklaar website": "Open the Klikklaar website",
+        "Screenshot van de Klikklaar website": "Screenshot of the Klikklaar website",
         "Website voor een sportkledingwinkel in Duhok. Met collecties, nieuwe drops, een sterke visuele stijl en bestellen via WhatsApp. Volledig responsive.":
             "Website for a sportswear shop in Duhok. With collections, new drops, a strong visual style and ordering via WhatsApp. Fully responsive.",
         "PHP website": "PHP website",

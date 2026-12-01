@@ -397,6 +397,10 @@
         "Het liefst 3 tot 4 weken voordat je de uitnodigingen wilt versturen. Haast? Met spoed is hij binnen 3 dagen klaar (+€40).": "Ideally 3 to 4 weeks before you want to send the invitations. In a hurry? With rush it's ready within 3 days (+€40).",
 
         "Waarmee kan ik je helpen?": "How can I help you?",
+        "Zo werkt het": "How it works",
+        "Je stuurt een bericht met wat je nodig hebt, bijvoorbeeld een website voor je zaak of een uitnodiging voor je bruiloft.": "You send a message with what you need, for example a website for your business or an invitation for your wedding.",
+        "Ik stuur je binnen 24 uur een voorstel met een vaste prijs, zodat je precies weet waar je aan toe bent.": "Within 24 hours I send you a proposal with a fixed price, so you know exactly what to expect.",
+        "Ga je akkoord, dan maak ik een eerste versie die je kunt bekijken en aanpassen tot je er blij mee bent.": "If you agree, I make a first version that you can review and change until you are happy with it.",
         "Wil je een website laten maken voor je bedrijf, een digitale trouwuitnodiging of heb je gewoon een vraag? Stuur me een bericht via het formulier, WhatsApp of e-mail. Ik werk vanuit Rotterdam voor klanten in Rotterdam, Schiedam, Vlaardingen en de rest van Nederland. Je krijgt meestal binnen 24 uur antwoord. Een eerste gesprek is altijd gratis en zonder verplichting. Benieuwd wat het kost? Bekijk eerst mijn": "Want a website for your business, a digital wedding invitation, or just have a question? Send me a message via the form, WhatsApp or email. I work from Rotterdam for clients in Rotterdam, Schiedam, Vlaardingen and the rest of the Netherlands. You usually get an answer within 24 hours. A first talk is always free, with no obligation. Curious about the cost? First check my",
         "diensten en prijzen": "services and prices",
         "of de": "or the",
@@ -407,6 +411,8 @@
         "Projecten en portfolio | Websites en games | Darvan Suleiman": "Projects and portfolio | Websites and games | Darvan Suleiman",
         "Contact | Website laten maken in Rotterdam | Darvan Suleiman": "Contact | Website design in Rotterdam | Darvan Suleiman",
         "Skills | Darvan Suleiman": "Skills | Darvan Suleiman",
+        "Darvan Suleiman | Frontend developer en websites in Rotterdam": "Darvan Suleiman | Frontend developer and websites in Rotterdam",
+        "Skills: JavaScript, TypeScript, PHP en Next.js | Darvan Suleiman": "Skills: JavaScript, TypeScript, PHP and Next.js | Darvan Suleiman",
         "Contact | Darvan Suleiman": "Contact | Darvan Suleiman",
     };
 

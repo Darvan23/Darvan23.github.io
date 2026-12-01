@@ -4,18 +4,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hoger of Lager? | Darvan Suleiman</title>
+    <title>Hoger of Lager? Gratis prijzen raadspel | Darvan Suleiman</title>
     <meta name="description" content="Raad of het volgende product duurder of goedkoper is. Een browsergame van Darvan Suleiman.">
     <meta name="theme-color" content="#070d24">
     <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=1">
+    <link rel="stylesheet" href="style.css?v=2">
     <script>try{var q=new URLSearchParams(location.search).get("notrack");if(q==="1")localStorage.setItem("umami.disabled","1");if(q==="0")localStorage.removeItem("umami.disabled");}catch(e){}</script>
     <script>try{var m=new URLSearchParams(location.search).get("me");if(m==="0")localStorage.removeItem("ds-me");else if(m)localStorage.setItem("ds-me",m);var me=localStorage.getItem("ds-me");if(me){var n=0,t=setInterval(function(){if(window.umami&&umami.identify){clearInterval(t);umami.identify("darvan-"+me,{owner:"Darvan",device:me});}else if(++n>40)clearInterval(t);},250);}}catch(e){}</script>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="db2eae29-f59c-4067-9ddf-e38b663fb989" data-domains="darvan.dev,darvan23.github.io"></script>
     <script src="game.js?v=1" defer></script>
+
+
+
+<style>
+.about-game{max-width:760px;margin:48px auto 40px;padding:0 20px;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.65;color:inherit;opacity:.92}
+.about-game h2{font-size:1.35rem;margin:0 0 .6em}
+.about-game h3{font-size:1.05rem;margin:1.4em 0 .4em}
+.about-game p,.about-game li{font-size:.98rem}
+.about-game ul{padding-left:1.2em}
+.about-game a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+</style>
 </head>
 
 <body>
@@ -75,7 +86,7 @@
         <!-- Game over -->
         <section class="screen" id="over" hidden>
             <p class="kicker" id="over-kicker">Game over</p>
-            <h1 class="final"><span id="final-score">0</span> punten</h1>
+            <p class="final"><span id="final-score">0</span> punten</p>
             <p class="new-record" id="new-record" hidden>🏆 Nieuw record!</p>
             <div class="stats">
                 <div><strong id="stat-rounds">0</strong><span>rondes goed</span></div>
@@ -91,6 +102,22 @@
 
     <canvas id="confetti" aria-hidden="true"></canvas>
     <footer class="foot">Prijzen zijn schattingen voor Nederland in 2026, alleen voor de fun.</footer>
+
+
+
+
+<section class="about-game" lang="nl">
+<h2>Hoger of Lager: het gratis prijzen raadspel</h2>
+<p>Hoger of Lager is een snel raadspel dat je gratis in je browser speelt. Je ziet een product met de prijs erbij. Daarna komt een nieuw product: is dat duurder of goedkoper? Raad je goed, dan krijg je punten en ga je door naar de volgende ronde. Hoe sneller je antwoordt, hoe meer punten je krijgt.</p>
+<h3>Regels</h3>
+<ul><li>Je hebt drie levens per spel.</li><li>Per ronde heb je tien seconden om te kiezen.</li><li>Drie keer goed op rij geeft een combo met dubbele punten.</li><li>Gebruik de knoppen of de pijltjestoetsen omhoog en omlaag.</li><li>Je beste score wordt bewaard als record.</li></ul>
+<p>De prijzen zijn schattingen voor Nederland en alleen bedoeld voor de lol. Kun jij je record verbreken?</p>
+<h3>Gratis, snel en zonder account</h3>
+<p>Je hoeft niets te installeren en je hoeft geen account aan te maken. De game laadt snel, ook op een trage verbinding, omdat er geen grote bestanden of advertenties in zitten. Je speelt op een laptop, een tablet of je telefoon, gewoon in de browser die je al hebt.</p>
+<p>Meer spellen: <a href="https://darvan.dev/project2-games/chess/chess.html">schaken</a>, <a href="https://darvan.dev/project2-games/dammen/dammen.html">dammen</a>, <a href="https://darvan.dev/project2-games/connectfour/connectfour.html">vier op een rij</a>, <a href="https://darvan.dev/project2-games/battleship/battleship.html">zeeslag</a>, <a href="https://darvan.dev/project2-games/memory/memory.html">memory</a>, <a href="https://darvan.dev/Maze/">doolhof</a>, <a href="https://darvan.dev/cat/">cat simulator</a> en <a href="https://darvan.dev/hoger-lager/">Hoger of Lager</a>.</p>
+<h3>Wie heeft dit gemaakt?</h3>
+<p>Deze game is gemaakt door Darvan Suleiman, frontend developer in opleiding uit Rotterdam. Alles is met de hand geschreven in HTML, CSS en JavaScript, zonder game-engine. Naast games bouw ik ook websites voor kleine bedrijven en digitale trouwuitnodigingen. Bekijk mijn <a href="https://darvan.dev/portofolio.html">portfolio</a>, de andere <a href="https://darvan.dev/project2-games/">gratis browsergames</a> of mijn <a href="https://darvan.dev/diensten.html">diensten en prijzen</a>.</p>
+</section>
 </body>
 
 </html>

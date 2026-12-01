@@ -79,7 +79,7 @@ main { flex: 1; display: grid; place-items: center; padding: 10px clamp(14px, 4v
 
 .kicker { color: var(--accent); font-weight: 600; margin: 0 0 8px; }
 
-h1 {
+h1, .final {
     margin: 0 0 16px;
     font-family: var(--display);
     font-size: clamp(2.8rem, 9vw, 5.5rem);
@@ -89,7 +89,7 @@ h1 {
     color: var(--white);
 }
 
-h1 span { color: var(--gold); font-size: 0.6em; vertical-align: middle; }
+h1 span, .final-x { color: var(--gold); font-size: 0.6em; vertical-align: middle; }
 
 .lead { max-width: 34em; margin: 0 auto 22px; font-size: 1.1rem; line-height: 1.6; }
 .lead strong { color: var(--white); }
